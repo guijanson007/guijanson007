@@ -4,10 +4,10 @@
 
 I am a Computer Engineering undergraduate at La Salle Campus Barcelona (URL) focused on low-latency infrastructure, backend architecture, and operating systems development. I build software prioritizing explicit resource control, POSIX compliance, and hardware-level mechanical sympathy.
 
-- ⚙️ **Currently building:** A custom C-based multi-process signal orchestrator and an LFS 12.2 (Systemd) environment.
+- ⚙️ **Currently building:** A custom C-based multi-process signal orchestrator and a basic http server using C++20.
 - 🔭 **University Role:** Teaching Assistant for 1st-year Computer Engineering, focusing on raw C programming.
 - 🌱 **Researching:** Lock-free data structures, operating systems.
-- ⚡ **Environment:** Fedora, Sway/Waybar, Neovim, Tmux, Clangd. 
+- ⚡ **Environment:** Fedora, Sway/Waybar, Neovim, Tmux, Clangd, Lazygit. 
 - 📫 **Reach me:** guilhermejanson@gmail.com
 
 ---
