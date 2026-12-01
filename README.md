@@ -26,9 +26,6 @@ I am a Computer Engineering undergraduate at La Salle Campus Barcelona (URL) foc
   <a href="https://en.cppreference.com/w/cpp" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="40" height="40"/> </a> 
   <a href="https://kernel.org/" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="40" height="40"/> </a>
   <a href="https://neovim.io/" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=neovim" alt="Neovim" width="40" height="40"/> </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/java" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="Java" width="40" height="40"/> </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="40" height="40"/> </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/spring" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=spring" alt="Spring" width="40" height="40"/> </a>
 </p>
 
 ---
